@@ -38,3 +38,6 @@ python classify.py . run_new
 详见 [NCCT 分类探索](NCCT分类探索.md)。v2/plan.md 与 v2/plan_v3.md 保留了训练前的设计。新增环境使用 Python 3.10、PyTorch 2.4.1、torchvision 0.19.1 及单独获取的 [DINOv3](https://github.com/facebookresearch/dinov3) 代码和 ViT-B/16 权重，使用时遵循相应许可。将 DINOV3_PARENT 设为 dinov3 包所在的父目录，ICH_ROOT 设为数据根目录。仓库不含权重。脚本里的历史作业号是可复核的实验标识，复跑时请将 run_112445、run_112468、run_112479 替换为自己的相应运行目录。Slurm 入口均在 v2 下执行。
 
 本研究以课程数据和人工 ROI 为条件，测试集已参与探索，报告不可用于临床决策。
+
+## [第四轮 DINOv3 末层微调与双视角消融](v4/README.md)
+

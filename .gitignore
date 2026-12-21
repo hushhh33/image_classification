@@ -17,3 +17,6 @@ uploaded.txt
 *.jsonl
 *.key
 .env
+*.safetensors
+private_*
+
