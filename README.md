@@ -32,3 +32,9 @@ python classify.py . run_new
 
 训练结果包括所有候选的 grid.csv、同一阈值消融 ablation.csv、模型比较 comparison.csv、训练折外预测 oof.csv、最终模型 model.joblib、测试预测 test.csv 与 metrics.json。若选中 LR，可用 python export_lr.py run_new 导出便携模型。仅加载自行生成的 joblib。课程报告中的表格取自 run_112445，重跑无需按测试分数筛选模型。
 
+
+## 预训练表征与消融
+
+详见 [NCCT 分类探索](NCCT分类探索.md)。v2/plan.md 与 v2/plan_v3.md 保留了训练前的设计。新增环境使用 Python 3.10、PyTorch 2.4.1、torchvision 0.19.1 及单独获取的 [DINOv3](https://github.com/facebookresearch/dinov3) 代码和 ViT-B/16 权重，使用时遵循相应许可。将 DINOV3_PARENT 设为 dinov3 包所在的父目录，ICH_ROOT 设为数据根目录。仓库不含权重。脚本里的历史作业号是可复核的实验标识，复跑时请将 run_112445、run_112468、run_112479 替换为自己的相应运行目录。Slurm 入口均在 v2 下执行。
+
+本研究以课程数据和人工 ROI 为条件，测试集已参与探索，报告不可用于临床决策。
