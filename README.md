@@ -42,3 +42,5 @@ python classify.py . run_new
 ## [第四轮 DINOv3 末层微调与双视角消融](v4/README.md)
 
 [第五轮 BrainCT-CLIP、解剖跨注意力及难负例消融](v5/README.md)
+
+[第六轮 动态融合、概率校准与难例排序](v6/README.md)
