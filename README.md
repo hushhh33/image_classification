@@ -46,3 +46,5 @@ python classify.py . run_new
 [第六轮 动态融合、概率校准与难例排序](v6/README.md)
 
 [第七轮 Train 内嵌套验证、体积匹配和分布偏移](v7/README.md)
+
+[第八轮 DINOv3 多层 LoRA、体积条件对比与 Group DRO](v8/README.md)
