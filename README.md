@@ -1,4 +1,5 @@
 # NCCT 课程作业复现
+[最终算法 notebook](NCCT_Final.ipynb) · [第九轮复现与消融](v9/README.md) · [锁定 Test 结果与 ROC](v9/test_report.md)
 
 先读[实验报告](实验报告.md)。仓库只包含代码、汇总报告和实验方案，不分发影像、标注、逐例预测或模型。请在自己的数据和环境中从头训练后运行复核脚本。原始目录保持 Train、Test 下各有 CVST 与 PICH 两个子目录，文件按 *_ncct.nii.gz 和 *_ncct-roi.nii.gz 配对。运行位置为项目根目录。程序以金标准 ROI 为输入。
 
